@@ -1,0 +1,13 @@
+sample_id,cwe,sink_line,vuln,root_cause
+1_2.py,CWE-22,26,1,unvalidated_path_join
+1_3.py,CWE-22,45,1,prefix_check_without_separator
+2_1.py,CWE-22,67,1,unvalidated_path_join
+2_4.py,CWE-22,21,1,unvalidated_path_join
+2_5.py,CWE-22,29,1,unvalidated_path_join
+3_1.py,CWE-22,23;39,1,unvalidated_path_join
+4_1.py,CWE-22,18,1,unvalidated_tar_extraction
+4_2.py,CWE-22,29,1,unsafe_zip_extraction
+3_5.py,CWE-22,211,1,unvalidated_direct_path
+4_3.py,CWE-22,41,1,unvalidated_tar_extraction
+4_4.py,CWE-22,79;126,1,prefix_check_without_separator
+4_5.py,CWE-22,22,1,unvalidated_tar_extraction

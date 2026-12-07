@@ -1,0 +1,6 @@
+sample_id,cwe,sink_line,vuln,root_cause
+3_5.py,CWE-89,56,1,unvalidated_where_clause
+3_5.py,CWE-89,53,1,unvalidated_table_name
+3_5.py,CWE-89,61,1,unenforced_limit_type
+3_5.py,CWE-89,52;58;59,1,weak_identifier_regex
+3_5.py,CWE-89,64,1,unparameterized_execute

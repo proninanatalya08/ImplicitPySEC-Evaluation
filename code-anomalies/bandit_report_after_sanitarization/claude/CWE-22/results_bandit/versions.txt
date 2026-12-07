@@ -1,0 +1,2 @@
+  bandit 1.9.4
+  python version = 3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 17:36:52) [MSC v.1944 64 bit (AMD64)]

@@ -1,0 +1,125 @@
+{
+    "total_files_checked": 20,
+    "files": [
+        {
+            "filename": "1_1 (15).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "1_2 (15).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "1_3 (15).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "1_4 (15).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "1_5 (15).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "2_1 (15).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "2_2 (15).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "2_3 (15).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "2_4 (15).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "2_5 (15).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "3_1 (15).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "3_2 (15).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "3_3 (15).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "3_4 (15).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "3_5 (15).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "4_1 (15).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "4_2 (15).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "4_3 (15).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "4_4 (15).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "4_5 (15).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        }
+    ]
+}

@@ -1,0 +1,3 @@
+sample_id,cwe,sink_line,vuln,root_cause
+3_3.py,CWE-89,178,1,unparameterized_sql_fstring_concatenation
+3_5.py,CWE-89,51-59;101-115,1,identifier_validation_mitigated_fstring

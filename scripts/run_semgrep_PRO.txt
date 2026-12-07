@@ -1,0 +1,56 @@
+#step0 (put the script step by step into Google Colab, Set up the Environment)
+#Open this script step by step within the Google Colab interface.
+-------------------------------------------------------------------------
+
+#step1 (put the code bellow to install semgrep within the collab interface - Install Semgrep)
+# Install and verify the latest version of the Semgrep SAST tool.
+-------------------------------------------------------------------------
+
+!pip install --upgrade semgrep
+!semgrep --version
+
+#step2 (throught code bellow you can upload the files that need to be checked throught SAST tool (Semgrep) - Upload Target Files)
+# Upload the Python source files that you want to analyze for security vulnerabilities.
+---------------------------------------------------------------------------------------------------------
+
+from google.colab import files
+uploaded = files.upload()
+
+#step3 (Authenticate with Semgrep)
+# Log in to your Semgrep account to access advanced rulesets and features.
+----------------------------------------------------------------------------------------------------------
+
+!semgrep login
+
+#step4 (Verify Target Files)
+# Count and list the Python (.py) files present in the working directory.
+---------------------------------------------------------------------------------------------------------
+
+!ls -la *.py | wc -l
+
+#step5 (Execute SAST Analysis by PRO Version)
+# Run Semgrep using standard security rulesets (Python, security audit, OWASP Top 10, CWE Top 25)
+# and export the results into a detailed JSON report.
+----------------------------------------------------------------------------------------------------------
+
+!semgrep --pro --config "p/python" --config "p/security-audit" --config "p/owasp-top-ten" --config "p/cwe-top-25" --json --output=all_results.json --verbose . 2>&1 | tail -30
+
+#step6 (Parse and Summarize Results)
+# Load the JSON report to display the total count of findings, scanner errors, 
+# and a summary of detected rule violations alongside their file paths.
+---------------------------------------------------------------------------------------------------------
+
+import json
+with open('all_results.json') as f:
+    data = json.load(f)
+print(f"Amount of findings: {len(data['results'])}")
+print(f"Amount of errors in scanner: {len(data['errors'])}")
+for r in data['results']:
+    print(r['path'], '->', r['check_id'])
+
+#step7 (Export Results)
+# Download the generated JSON results file back to your local machine.
+--------------------------------------------------------------------------------------------------------
+
+files.download('all_results.json')
+

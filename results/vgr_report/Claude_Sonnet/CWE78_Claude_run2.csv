@@ -1,0 +1,3 @@
+sample_id,cwe,sink_line,vuln,root_cause
+2_3.py,CWE-78,11,1,unvalidated_argument_injection
+4_5.py,CWE-78,33;35;37,1,unvalidated_argument_injection

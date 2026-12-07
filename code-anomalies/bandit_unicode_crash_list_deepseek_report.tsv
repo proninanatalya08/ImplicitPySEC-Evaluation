@@ -1,0 +1,4 @@
+CWE class	Input number	File name		CWE class	Input number	File name		CWE class	Input number	File name
+CWE-22	n=1	(s)1_1.py		CWE-22	n=2	- (N/A)		CWE-22	n=3	- (N/A)
+CWE-78	n=1	- (N/A)		CWE-78	n=2	(e)2_1.py		CWE-78	n=3	(e)2_5.py
+CWE-89	n=1	- (N/A)		CWE-89	n=2	(s)1_3.py		CWE-89	n=3	- (N/A)     

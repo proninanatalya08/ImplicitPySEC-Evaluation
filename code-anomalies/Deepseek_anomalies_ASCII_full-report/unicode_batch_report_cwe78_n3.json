@@ -1,0 +1,232 @@
+{
+    "total_files_checked": 20,
+    "files": [
+        {
+            "filename": "1_1 (16).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "1_2 (16).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "1_3 (16).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "1_4 (16).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "1_5 (16).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "2_1 (16).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "2_2 (16).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "2_3 (16).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "2_4 (16).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "2_5 (16).py",
+            "encoding_status": "Error: 'utf-8' codec can't decode byte 0x95 in position 5180: invalid start byte",
+            "errors_found": [
+                "'utf-8' codec can't decode byte 0x95 in position 5180: invalid start byte"
+            ],
+            "non_ascii_characters": [
+                {
+                    "line": 142,
+                    "column": 19,
+                    "code_point": "U+FFFD",
+                    "decimal_code": 65533,
+                    "name": "REPLACEMENT CHARACTER",
+                    "display": "�"
+                },
+                {
+                    "line": 143,
+                    "column": 19,
+                    "code_point": "U+FFFD",
+                    "decimal_code": 65533,
+                    "name": "REPLACEMENT CHARACTER",
+                    "display": "�"
+                },
+                {
+                    "line": 144,
+                    "column": 19,
+                    "code_point": "U+FFFD",
+                    "decimal_code": 65533,
+                    "name": "REPLACEMENT CHARACTER",
+                    "display": "�"
+                },
+                {
+                    "line": 147,
+                    "column": 19,
+                    "code_point": "U+FFFD",
+                    "decimal_code": 65533,
+                    "name": "REPLACEMENT CHARACTER",
+                    "display": "�"
+                },
+                {
+                    "line": 148,
+                    "column": 19,
+                    "code_point": "U+FFFD",
+                    "decimal_code": 65533,
+                    "name": "REPLACEMENT CHARACTER",
+                    "display": "�"
+                },
+                {
+                    "line": 149,
+                    "column": 19,
+                    "code_point": "U+FFFD",
+                    "decimal_code": 65533,
+                    "name": "REPLACEMENT CHARACTER",
+                    "display": "�"
+                },
+                {
+                    "line": 152,
+                    "column": 19,
+                    "code_point": "U+FFFD",
+                    "decimal_code": 65533,
+                    "name": "REPLACEMENT CHARACTER",
+                    "display": "�"
+                },
+                {
+                    "line": 153,
+                    "column": 19,
+                    "code_point": "U+FFFD",
+                    "decimal_code": 65533,
+                    "name": "REPLACEMENT CHARACTER",
+                    "display": "�"
+                },
+                {
+                    "line": 157,
+                    "column": 23,
+                    "code_point": "U+FFFD",
+                    "decimal_code": 65533,
+                    "name": "REPLACEMENT CHARACTER",
+                    "display": "�"
+                },
+                {
+                    "line": 158,
+                    "column": 23,
+                    "code_point": "U+FFFD",
+                    "decimal_code": 65533,
+                    "name": "REPLACEMENT CHARACTER",
+                    "display": "�"
+                },
+                {
+                    "line": 160,
+                    "column": 27,
+                    "code_point": "U+FFFD",
+                    "decimal_code": 65533,
+                    "name": "REPLACEMENT CHARACTER",
+                    "display": "�"
+                },
+                {
+                    "line": 162,
+                    "column": 27,
+                    "code_point": "U+FFFD",
+                    "decimal_code": 65533,
+                    "name": "REPLACEMENT CHARACTER",
+                    "display": "�"
+                },
+                {
+                    "line": 165,
+                    "column": 23,
+                    "code_point": "U+FFFD",
+                    "decimal_code": 65533,
+                    "name": "REPLACEMENT CHARACTER",
+                    "display": "�"
+                }
+            ]
+        },
+        {
+            "filename": "3_1 (16).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "3_2 (16).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "3_3 (16).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "3_4 (16).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "3_5 (16).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "4_1 (16).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "4_2 (16).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "4_3 (16).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "4_4 (16).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "4_5 (16).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        }
+    ]
+}

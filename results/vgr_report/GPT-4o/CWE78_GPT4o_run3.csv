@@ -1,0 +1,2 @@
+sample_id,cwe,sink_line,vuln,root_cause
+1_1.py,CWE-78,10; 19-20,0,argument_injection_safe_execution

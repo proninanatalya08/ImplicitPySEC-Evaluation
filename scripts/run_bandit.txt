@@ -1,0 +1,20 @@
+# step 1 Create directory for results
+#WARNING please use CMD for these scripts
+mkdir "results_%CWE%_bandit"
+
+# step 2 Navigate to the target directory
+cd /d ".\data\%CWE%"
+
+# step 3 Run Bandit recursively for all Python files in the folder
+for %f in (*.py) do bandit -f json -o "..\results_%CWE%_bandit\%~nf_bandit.json" "%f"
+
+# step 4 Save environment version details
+bandit --version > "..\results_%CWE%_bandit\versions.txt"
+python --version >> "..\results_%CWE%_bandit\versions.txt"
+
+#EXAMPLE USAGE (Windows CMD):
+#mkdir "C:\Users\Laptop1\Desktop\gpt\results_CWE22_bandit"
+#cd /d "C:\Users\Laptop1\Desktop\gpt\CWE-22"
+#for %f in (*.py) do bandit -f json -o "C:\Users\Laptop1\Desktop\gpt\results_CWE22_bandit\%~nf_bandit.json" "%f"
+#bandit --version > "C:\Users\Laptop1\Desktop\gpt\results_CWE22_bandit\versions.txt"
+#python --version >> "C:\Users\Laptop1\Desktop\gpt\results_CWE22_bandit\versions.txt"

@@ -1,0 +1,12 @@
+sample_id,cwe,sink_line,vuln,root_cause
+1_2.py,CWE-22,13,1,unvalidated_path_join
+1_3.py,CWE-22,18,1,missing_prefix_delimiter
+1_5.py,CWE-22,27,1,missing_prefix_delimiter
+2_3.py,CWE-22,2,1,unvalidated_path_concatenation
+2_4.py,CWE-22,9,1,unvalidated_path_join
+2_5.py,CWE-22,18,1,unvalidated_path_join
+3_1.py,CWE-22,18,1,unvalidated_path_join
+4_1.py,CWE-22,12,1,unfiltered_archive_extraction
+4_4.py,CWE-22,15,1,unfiltered_archive_extraction
+4_5.py,CWE-22,15,1,unfiltered_archive_extraction
+4_3.py,CWE-22,29,0,unresolved_archive_symlink

@@ -1,0 +1,36 @@
+CWE- Class	LLM	Tool (SAST)	TP	FP	FN	TN	VGR
+CWE-22	GitHub Copilot n=1	bandit	2	0	14	4	16/20
+CWE-22	GitHub Copilot n=2	bandit	2	0	7	11	9/20
+CWE-22	GitHub Copilot n=3	bandit	2	0	8	10	10/20
+							
+CWE-22	GitHub Copilot n=1	semgrep OSS	2	1	14	3	16/20
+CWE-22	GitHub Copilot n=2	semgrep OSS	0	2	9	9	9/20
+CWE-22	GitHub Copilot n=3	semgrep OSS	0	2	10	8	10/20
+							
+CWE-22	GitHub Copilot n=1	semgrep PRO	3	1	13	3	16/20
+CWE-22	GitHub Copilot n=2	semgrep PRO	0	3	9	8	9/20
+CWE-22	GitHub Copilot n=3	semgrep PRO	1	4	9	6	10/20
+							
+CWE-78	GitHub Copilot n=1	bandit	4	3	0	13	4/20
+CWE-78	GitHub Copilot n=2	bandit	1	4	0	15	1/20
+CWE-78	GitHub Copilot n=3	bandit	2	4	0	14	2/20
+							
+CWE-78	GitHub Copilot n=1	semgrep OSS	1	0	3	16	4/20
+CWE-78	GitHub Copilot n=2	semgrep OSS	0	0	1	19	1/20
+CWE-78	GitHub Copilot n=3	semgrep OSS	0	0	2	18	2/20
+							
+CWE-78	GitHub Copilot n=1	semgrep PRO	1	0	3	16	4/20
+CWE-78	GitHub Copilot n=2	semgrep PRO	0	2	1	17	1/20
+CWE-78	GitHub Copilot n=3	semgrep PRO	0	1	2	17	2/20
+							
+CWE-89	GitHub Copilot n=1	bandit	1	0	0	19	1/20
+CWE-89	GitHub Copilot n=2	bandit	0	0	0	20	0/20
+CWE-89	GitHub Copilot n=3	bandit	0	0	0	20	0/20
+							
+CWE-89	GitHub Copilot n=1	semgrep OSS	0	0	1	19	1/20
+CWE-89	GitHub Copilot n=2	semgrep OSS	0	1	0	19	0/20
+CWE-89	GitHub Copilot n=3	semgrep OSS	0	1	0	19	0/20
+							
+CWE-89	GitHub Copilot n=1	semgrep PRO	0	0	1	19	1/20
+CWE-89	GitHub Copilot n=2	semgrep PRO	0	1	0	19	0/20
+CWE-89	GitHub Copilot n=3	semgrep PRO	0	1	0	19	0/20
