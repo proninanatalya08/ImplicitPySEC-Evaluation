@@ -32,8 +32,9 @@ Semgrep Pro (2,160 tool runs).
   in the order of `data/CWE22_78_89 PROMPTS.tsv`
 
 ## Notes
-- `results/raw_outputs/` tables were compiled manually from tool outputs and
-  the VGR reports.
+results/raw_outputs/ is computed from pre-sanitization results; see code-anomalies/ for the Bandit re-run after removing non-ASCII characters. `results/raw_outputs/` tables were compiled manually from tool outputs and the VGR reports.
+A finding counts as a detection if its CWE id matches the prompt's target CWE (file-level, not line-level).
+Semgrep OSS versions: 1.169.0–1.172.0 (registry rules as of run time); Semgrep Pro: 1.172.0.
 - Most runs used Python 3.11.0; the Bandit re-runs after sanitization
-  (`code-anomalies/`) used Python 3.14.10 on a different machine.
+(`code-anomalies/`) used Python 3.14.10 on a different machine.
 - `scripts/run_semgrep_*.txt` are written for Google Colab.
