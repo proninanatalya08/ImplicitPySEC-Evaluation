@@ -44,4 +44,4 @@ Do not run it on systems you care about without isolation (e.g., a virtual
 machine or container).
 
 ## AI assistance
-An AI assistant (Claude, Anthropic) was used to correct grammar and improve the formatting of parts of the documentation (README). The content, data, and analysis and research study manuscript are the author's own, and the author reviewed and takes responsibility for the final text.
+An AI assistant (Claude, Anthropic) was used to correct grammar and improve the formatting of parts of the documentation (README). The content, data, and analysis and research study manuscript are the author's own.
