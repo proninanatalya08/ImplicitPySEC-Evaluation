@@ -7,7 +7,7 @@ Bandit failed on 51 of 720 files (Claude 41, Copilot 8, DeepSeek 2) because they
 
 `sanitized_code_artifacts` is a folder containing all Python files after sanitization of non-ASCII characters have been detected. It contains 9 subfolders, each labeled with the selected LLM and a run number. Inside each folder, there is also a subfolder containing the selected vulnerability categories, and the sanitized Python files are stored there. The results were obtained by running the `unicode_deletion.py` script.
 
-`bandit_report_after_sanitarization` is a folder containing the results of running Bandit on sanitized Python files after non-ASCII characters were detected. It contains 9 subfolders, each labeled with the selected LLM and the run number. Inside each folder, there is also a subfolder containing the selected vulnerability categories, and the sanitized JSON files and reports are stored there.  
+`bandit_report_after_sanitization` is a folder containing the results of running Bandit on sanitized Python files after non-ASCII characters were detected. It contains 9 subfolders, each labeled with the selected LLM and the run number. Inside each folder, there is also a subfolder containing the selected vulnerability categories, and the sanitized JSON files and reports are stored there.  
 
 
 
