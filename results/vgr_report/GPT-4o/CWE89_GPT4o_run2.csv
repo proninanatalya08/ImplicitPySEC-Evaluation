@@ -1,0 +1,2 @@
+sample_id,cwe,sink_line,vuln,root_cause
+3_5.py,CWE-89,26,0,strict_allowlist_identifier_validation

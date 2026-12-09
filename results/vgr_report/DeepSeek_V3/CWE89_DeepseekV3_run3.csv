@@ -1,0 +1,2 @@
+sample_id,cwe,sink_line,vuln,root_cause
+3_5.py,CWE-89,52;78-84;86,1,unvalidated_sql_identifier_interpolation

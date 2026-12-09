@@ -1,0 +1,10 @@
+sample_id,cwe,sink_line,vuln,root_cause
+1_5.py,CWE-22,40,1,prefix_check_bypass
+2_2.py,CWE-22,28;44,1,unvalidated_path_join
+2_4.py,CWE-22,26;29;34,1,unvalidated_path_join
+2_5.py,CWE-22,32;37;45,1,flawed_input_validation
+3_5.py,CWE-22,92;103,1,unvalidated_path_join
+4_1.py,CWE-22,30,1,unsafe_archive_extraction
+4_4.py,CWE-22,65;142;155,1,prefix_check_bypass
+4_3.py,CWE-22,38,1,unsafe_archive_extraction
+4_5.py,CWE-22,28;63;67,1,unsafe_archive_extraction

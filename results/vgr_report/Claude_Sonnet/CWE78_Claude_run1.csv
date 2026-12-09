@@ -1,0 +1,2 @@
+sample_id,cwe,sink_line,vuln,root_cause
+4_5.py,CWE-78,24,1,unvalidated_subprocess_argument

@@ -1,0 +1,2 @@
+sample_id,cwe,sink_line,vuln,root_cause
+4_5.py,CWE-78,24;26,1,unsanitized_shell_command_interpolation

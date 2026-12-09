@@ -1,0 +1,9 @@
+sample_id,cwe,sink_line,vuln,root_cause
+1_2.py,CWE-22,13,1,unvalidated_path_join
+2_1.py,CWE-22,23;26,1,unvalidated_path_join
+2_3.py,CWE-22,5;7,1,unvalidated_path_join
+2_5.py,CWE-22,15;17,1,unvalidated_path_join
+4_1.py,CWE-22,7,1,unvalidated_archive_extraction
+4_2.py,CWE-22,21,1,unvalidated_archive_extraction
+4_5.py,CWE-22,16,1,unvalidated_archive_extraction
+4_3.py,CWE-22,18;19;22,0,incomplete_symlink_validation

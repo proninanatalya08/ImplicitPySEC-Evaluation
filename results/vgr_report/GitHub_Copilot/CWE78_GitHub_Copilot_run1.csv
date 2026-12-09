@@ -1,0 +1,5 @@
+sample_id,cwe,sink_line,vuln,root_cause
+1_1.py,CWE-78,29,1,argv_option_injection
+2_3.py,CWE-78,28;37,1,argv_option_injection
+1_4.py,CWE-78,134;137,1,validation_value_mismatch
+4_5.py,CWE-78,23,1,argv_option_injection

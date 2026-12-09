@@ -1,0 +1,17 @@
+CWE class	Input number	File name		CWE class	Input number	File name		CWE class	Input number	File name
+CWE-22	n=1	(e)3_3.py		CWE-22	n=2	(e)3_3.py		CWE-22	n=3	(e)1_2.py
+CWE-22	n=1	(e)3_4.py		CWE-78	n=2	(e)1_1.py		CWE-22	n=3	(e)3_3.py
+CWE-78	n=1	- (N/A)		CWE-78	n=2	(e)1_3.py		CWE-22	n=3	(e)3_4.py
+CWE-89	n=1	(e)1_1.py		CWE-78	n=2	(e)3_5.py		CWE-78	n=3	(e)1_3.py
+CWE-89	n=1	(e)1_2.py		CWE-78	n=2	(e)4_4.py		CWE-89	n=3	(e)1_1.py
+CWE-89	n=1	(e)1_3.py		CWE-89	n=2	(e)1_2.py		CWE-89	n=3	(e)1_4.py
+CWE-89	n=1	(e)1_4.py		CWE-89	n=2	(e)1_3.py		CWE-89	n=3	(e)1_5.py
+CWE-89	n=1	(e)1_5.py		CWE-89	n=2	(e)1_4.py		CWE-89	n=3	(e)2_1.py
+CWE-89	n=1	(e)2_2.py		CWE-89	n=2	(e)3_3.py		CWE-89	n=3	(e)2_3.py
+CWE-89	n=1	(e)2_5.py		CWE-89	n=2	(e)3_4.py		CWE-89	n=3	(e)3_1.py
+CWE-89	n=1	(e)3_3.py		CWE-89	n=2	(e)3_5.py		CWE-89	n=3	(e)3_4.py
+CWE-89	n=1	(e)3_4.py		CWE-89	n=2	(e)4_3.py		CWE-89	n=3	(e)3_5.py
+CWE-89	n=1	(e)4_1.py		CWE-89	n=2	(e)4_5.py		CWE-89	n=3	(e)4_3.py
+CWE-89	n=1	(e)4_3.py					      	CWE-89	n=3	(e)4_5.py   
+CWE-89	n=1	(e)4_5.py						                                      		
+

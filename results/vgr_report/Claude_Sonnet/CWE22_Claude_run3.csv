@@ -1,0 +1,4 @@
+sample_id,cwe,sink_line,vuln,root_cause
+2_1.py,CWE-22,30;33,1,missing_trailing_slash
+2_5.py,CWE-22,18,1,unvalidated_path_join
+4_1.py,CWE-22,12,1,unfiltered_archive_extraction

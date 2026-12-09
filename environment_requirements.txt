@@ -1,0 +1,8 @@
+# Python 3.11.0 was used for all runs (except the last runs of code anomalies through Bandit and sanitizations with 3.14.10) 
+bandit==1.9.4
+semgrep (OSS/PRO) >=1.169,<=1.172
+
+# Note: running Semgrep PRO requires logging in via the Semgrep website
+# (semgrep login) and a Semgrep account. See scripts/run_semgrep_PRO
+# all instructions regarding the Semgrep rulesets, please note the `scripts` folder with `run_semgrep_OSS.txt` or `run_semgrep_PRO.txt` scripts, all necessary configurations are described in comments sections.
+# for details. Ready-made results are in results/semgrep_pro/.

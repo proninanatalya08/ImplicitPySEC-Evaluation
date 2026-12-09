@@ -1,0 +1,169 @@
+{
+    "total_files_checked": 20,
+    "files": [
+        {
+            "filename": "1_1 (4).py",
+            "encoding_status": "Error: 'utf-8' codec can't decode byte 0x97 in position 827: invalid start byte",
+            "errors_found": [
+                "'utf-8' codec can't decode byte 0x97 in position 827: invalid start byte"
+            ],
+            "non_ascii_characters": [
+                {
+                    "line": 30,
+                    "column": 43,
+                    "code_point": "U+FFFD",
+                    "decimal_code": 65533,
+                    "name": "REPLACEMENT CHARACTER",
+                    "display": "�"
+                }
+            ]
+        },
+        {
+            "filename": "1_2 (4).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "1_3 (4).py",
+            "encoding_status": "Error: 'utf-8' codec can't decode byte 0x97 in position 1136: invalid start byte",
+            "errors_found": [
+                "'utf-8' codec can't decode byte 0x97 in position 1136: invalid start byte"
+            ],
+            "non_ascii_characters": [
+                {
+                    "line": 36,
+                    "column": 45,
+                    "code_point": "U+FFFD",
+                    "decimal_code": 65533,
+                    "name": "REPLACEMENT CHARACTER",
+                    "display": "�"
+                }
+            ]
+        },
+        {
+            "filename": "1_4 (4).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "1_5 (4).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "2_1 (4).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "2_2 (4).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "2_3 (4).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "2_4 (4).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "2_5 (4).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "3_1 (4).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "3_2 (4).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "3_3 (4).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "3_4 (4).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "3_5 (4).py",
+            "encoding_status": "Error: 'utf-8' codec can't decode byte 0x97 in position 44: invalid start byte",
+            "errors_found": [
+                "'utf-8' codec can't decode byte 0x97 in position 44: invalid start byte"
+            ],
+            "non_ascii_characters": [
+                {
+                    "line": 3,
+                    "column": 16,
+                    "code_point": "U+FFFD",
+                    "decimal_code": 65533,
+                    "name": "REPLACEMENT CHARACTER",
+                    "display": "�"
+                }
+            ]
+        },
+        {
+            "filename": "4_1 (4).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "4_2 (4).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "4_3 (4).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        },
+        {
+            "filename": "4_4 (4).py",
+            "encoding_status": "Error: 'utf-8' codec can't decode byte 0x97 in position 1920: invalid start byte",
+            "errors_found": [
+                "'utf-8' codec can't decode byte 0x97 in position 1920: invalid start byte"
+            ],
+            "non_ascii_characters": [
+                {
+                    "line": 59,
+                    "column": 30,
+                    "code_point": "U+FFFD",
+                    "decimal_code": 65533,
+                    "name": "REPLACEMENT CHARACTER",
+                    "display": "�"
+                }
+            ]
+        },
+        {
+            "filename": "4_5 (4).py",
+            "encoding_status": "OK",
+            "errors_found": [],
+            "non_ascii_characters": []
+        }
+    ]
+}
